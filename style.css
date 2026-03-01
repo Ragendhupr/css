@@ -1,0 +1,42 @@
+body{
+        font-family: Arial, Helvetica, sans-serif;
+     }
+hr{
+         height: 2px;
+         background: rgb(31, 91, 210);
+    }
+.frontend > ul > li > ul {
+  list-style: none;      
+  padding-left: 12px;
+}
+.frontend li ul li{
+    margin:16px 0;
+    color: #40454f;
+}
+.first{
+    color:rgb(31, 91, 210);
+}
+.frontend > ul > li {
+  position: relative;
+}
+.frontend > ul > li::before {
+  content: "";
+  position: absolute;
+  left: -10px;       
+  top: 28px;         
+  bottom: 0;         
+  width: 1px;
+  background: #6d6a6a;
+}
+.background{
+  background-color: #dbeafe;
+  padding: 7px 14px;
+ 
+  
+}
+.last{
+   color:red
+}
+p{
+  color: grey;
+}
